@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--brand-font-serif);
+  --font-sans: var(--brand-font-sans);
+
+  --color-canvas: var(--brand-canvas);
+  --color-forest: var(--brand-forest);
+  --color-sand: var(--brand-sand);
+  --color-ink: var(--brand-ink);
+  --color-sage: var(--brand-sage);
+}
+
+@layer base {
+  :root {
+    color-scheme: light only;
+    --brand-canvas: #F7F5EF;
+    --brand-forest: #183D32;
+    --brand-sand: #B6A58A;
+    --brand-ink: #202A25;
+    --brand-sage: #E6EDE6;
+    --brand-font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+    --brand-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+    background-color: var(--brand-canvas);
+    color: var(--brand-ink);
+    font-family: var(--brand-font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--brand-canvas);
+    color: var(--brand-ink);
+    font-family: var(--brand-font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--brand-font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-sand);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 2px rgba(24, 61, 50, 0.35);
+  }
+}
+
+.heading-h1 {
+  font-family: var(--brand-font-serif);
+  font-size: clamp(2.35rem, 4.4vw, 4.35rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+.heading-h2 {
+  font-family: var(--brand-font-serif);
+  font-size: clamp(1.85rem, 3.1vw, 2.85rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  font-weight: 500;
+}
+
+.heading-h3 {
+  font-family: var(--brand-font-serif);
+  font-size: clamp(1.375rem, 1.8vw, 1.75rem);
+  line-height: 1.24;
+  font-weight: 500;
+}
+
+.body-editorial {
+  font-family: var(--brand-font-sans);
+  font-size: clamp(1rem, 1.1vw, 1.125rem);
+  line-height: 1.68;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Transições contínuas multi-estágio entre blocos escuros e claros */
+.fade-hero-bottom {
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    color-mix(in srgb, var(--brand-forest) 30%, transparent) 38%,
+    color-mix(in srgb, var(--brand-forest) 76%, transparent) 74%,
+    var(--brand-forest) 100%
+  );
+}
+
+.fade-forest-to-canvas {
+  background: linear-gradient(
+    to bottom,
+    var(--brand-forest) 0%,
+    color-mix(in srgb, var(--brand-forest) 80%, var(--brand-sage) 20%) 18%,
+    color-mix(in srgb, var(--brand-forest) 50%, var(--brand-sage) 50%) 38%,
+    color-mix(in srgb, var(--brand-sage) 82%, var(--brand-forest) 18%) 58%,
+    color-mix(in srgb, var(--brand-canvas) 55%, var(--brand-sage) 45%) 78%,
+    transparent 100%
+  );
+}
+
+.fade-sage-to-seam {
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    color-mix(in srgb, var(--brand-sage) 92%, var(--brand-forest) 8%) 26%,
+    color-mix(in srgb, var(--brand-sage) 76%, var(--brand-forest) 24%) 56%,
+    color-mix(in srgb, var(--brand-sage) 60%, var(--brand-forest) 40%) 82%,
+    color-mix(in srgb, var(--brand-sage) 52%, var(--brand-forest) 48%) 100%
+  );
+}
+
+.fade-canvas-to-seam {
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    color-mix(in srgb, var(--brand-canvas) 50%, var(--brand-sage) 50%) 25%,
+    color-mix(in srgb, var(--brand-sage) 86%, var(--brand-forest) 14%) 52%,
+    color-mix(in srgb, var(--brand-sage) 66%, var(--brand-forest) 34%) 78%,
+    color-mix(in srgb, var(--brand-sage) 52%, var(--brand-forest) 48%) 100%
+  );
+}
+
+.fade-seam-to-forest {
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--brand-sage) 52%, var(--brand-forest) 48%) 0%,
+    color-mix(in srgb, var(--brand-sage) 40%, var(--brand-forest) 60%) 20%,
+    color-mix(in srgb, var(--brand-sage) 22%, var(--brand-forest) 78%) 46%,
+    color-mix(in srgb, var(--brand-sage) 7%, var(--brand-forest) 93%) 76%,
+    var(--brand-forest) 100%
+  );
+}
+
+.fade-forest-to-seam {
+  background: linear-gradient(
+    to bottom,
+    var(--brand-forest) 0%,
+    color-mix(in srgb, var(--brand-sage) 7%, var(--brand-forest) 93%) 24%,
+    color-mix(in srgb, var(--brand-sage) 22%, var(--brand-forest) 78%) 54%,
+    color-mix(in srgb, var(--brand-sage) 40%, var(--brand-forest) 60%) 80%,
+    color-mix(in srgb, var(--brand-sage) 52%, var(--brand-forest) 48%) 100%
+  );
+}
+
+.fade-seam-to-sage {
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--brand-sage) 52%, var(--brand-forest) 48%) 0%,
+    color-mix(in srgb, var(--brand-sage) 62%, var(--brand-forest) 38%) 20%,
+    color-mix(in srgb, var(--brand-sage) 78%, var(--brand-forest) 22%) 48%,
+    color-mix(in srgb, var(--brand-sage) 93%, var(--brand-forest) 7%) 78%,
+    transparent 100%
+  );
+}
+
+.fade-seam-to-canvas {
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--brand-sage) 52%, var(--brand-forest) 48%) 0%,
+    color-mix(in srgb, var(--brand-sage) 68%, var(--brand-forest) 32%) 22%,
+    color-mix(in srgb, var(--brand-sage) 88%, var(--brand-forest) 12%) 48%,
+    color-mix(in srgb, var(--brand-canvas) 55%, var(--brand-sage) 45%) 76%,
+    transparent 100%
+  );
+}
+
