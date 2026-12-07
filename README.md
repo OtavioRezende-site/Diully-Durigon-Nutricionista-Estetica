@@ -25,20 +25,21 @@ npm run build
 npm run preview
 ```
 
-## Publicação estática no GitHub Pages
+## Publicação no GitHub Pages
 
-O arquivo `vite.config.ts` já está configurado com `base: './'`, garantindo que o bundle gerado em `dist/` funcione tanto em domínio raiz quanto em subdiretório (`https://usuario.github.io/nome-do-repositorio/`).
+O projeto já inclui:
 
-### Passo a passo para publicar
+- `vite.config.ts` configurado com `base: './'` (compatível com subdiretórios como `https://usuario.github.io/Modelo-LP-Nutricionista/`).
+- `.github/workflows/deploy.yml` pronto para compilar o app (`npm run build`) e publicar a pasta `dist/` automaticamente a cada push na branch `main`.
+- `public/.nojekyll` para evitar bloqueios do Jekyll em arquivos estáticos.
 
-1. Gere os arquivos estáticos e valide o projeto localmente:
-   ```bash
-   npm run lint
-   npm run build
-   ```
-2. **Opção A — Via GitHub Actions (recomendada):**
-   - No repositório do GitHub, acesse **Settings → Pages → Build and deployment** e selecione **GitHub Actions**.
-   - Adicione um workflow em `.github/workflows/deploy.yml` executando `npm ci`, `npm run build` e publicando a pasta `dist/` com `actions/upload-pages-artifact` e `actions/deploy-pages`.
-3. **Opção B — Via branch `gh-pages`:**
-   - Envie o conteúdo da pasta `dist/` gerada pelo `npm run build` para a branch `gh-pages` (por exemplo, com `npx gh-pages -d dist`).
-   - Em **Settings → Pages**, selecione a branch `gh-pages` e a pasta `/ (root)`.
+> **Importante:** Não use a opção **Deploy from a branch → `main` / `/ (root)`**, pois ela serve o `index.html` sem compilação e gera tela branca no navegador.
+
+### Como ativar no repositório do GitHub
+
+1. Envie o código atualizado (incluindo `.github/workflows/deploy.yml`) para a branch `main`.
+2. No GitHub, abra **Settings → Pages → Build and deployment**.
+3. Em **Source**, troque **Deploy from a branch** para **GitHub Actions**.
+4. *(Opcional — mapa do Google Maps)* Caso queira exibir o mapa interativo no link publicado, adicione o segredo `VITE_GOOGLE_MAPS_API_KEY` em **Settings → Secrets and variables → Actions** e autorize o domínio `https://*.github.io/*` nas restrições HTTP da chave no Google Cloud.
+5. Aguarde a execução do workflow **Deploy to GitHub Pages** na aba **Actions** (ou clique em **Run workflow**).
+

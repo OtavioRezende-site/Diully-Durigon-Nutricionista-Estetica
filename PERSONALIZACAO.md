@@ -35,7 +35,7 @@ Este documento orienta a personalização rápida e segura deste modelo para nov
 | `content.steps.items` | Sequência numerada das 4 etapas do atendimento | Como funciona | `[{ step: '01', title: 'Primeiro contato', description: '...' }]` | Obrigatório (se seção ativa) |
 | `content.differentials` | Imagem ampla e 3 diferenciais curtos | Diferenciais | `{ image: {...}, items: [...] }` | Obrigatório (se seção ativa) |
 | `content.modalities.items` | Blocos de atendimento (`presencial` e `online`) com `enabled`, descrição, imagem e CTA | Modalidades | `[{ id: 'presencial', enabled: true, ... }]` | Obrigatório (se seção ativa) |
-| `content.plans` | Nota ilustrativa e lista de modalidades de acompanhamento | Planos | `{ illustrativeNote: '...', items: [...] }` | Opcional |
+| `content.plans` | Catálogo compartilhado de benefícios (`featureCatalog`), valores (`price`, `priceNote`) e lista de planos | Planos | `{ featureCatalog: [...], items: [{ name: '...', price: 'R$ ...', includedFeatureIds: [...] }] }` | Opcional |
 | `content.testimonials.items` | Depoimentos reais e autorizados (`author`, `context`, `quote`) | Depoimentos | `[{ id: '1', author: 'Nome', context: '...', quote: '...' }]` | Opcional |
 | `content.preContact` | Perguntas, opções dos 3 passos e rótulos de interface | Pré-contato | `{ stepTitles: [...], objectives: [...], ... }` | Obrigatório (se seção ativa) |
 | `content.faq.items` | Perguntas e respostas curtas | FAQ | `[{ question: '...', answer: '...' }]` | Obrigatório (se seção ativa) |

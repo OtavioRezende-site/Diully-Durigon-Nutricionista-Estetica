@@ -172,11 +172,19 @@ export interface SiteConfig {
       title: string;
       subtitle: string;
       illustrativeNote: string;
+      featureCatalog: Array<{
+        id: string;
+        label: string;
+      }>;
       items: Array<{
         id: string;
         name: string;
         purpose: string;
+        price: string;
+        priceNote: string;
         description: string;
+        highlight?: boolean;
+        includedFeatureIds: string[];
         ctaLabel: string;
       }>;
     };
@@ -567,35 +575,100 @@ export const siteConfig: SiteConfig = {
     },
     plans: {
       eyebrow: 'Planos de acompanhamento',
-      title: 'Modalidades pensadas para cada momento.',
+      title: 'Três formatos para o seu momento de cuidado.',
       subtitle:
-        'Escolha entre um ponto de partida estruturado ou formatos voltados à continuidade do cuidado.',
+        'Compare o que está incluído em cada etapa — do planejamento inicial ao suporte continuado.',
       illustrativeNote:
-        'Modalidades apresentadas em caráter ilustrativo. Nomenclatura, formato e disponibilidade são configuráveis conforme cada atendimento.',
+        'Valores, nomenclaturas e benefícios exibidos em caráter ilustrativo para demonstração, totalmente configuráveis conforme cada atendimento.',
+      featureCatalog: [
+        {
+          id: 'avaliacao-completa',
+          label: 'Consulta detalhada de rotina, saúde e objetivos',
+        },
+        {
+          id: 'plano-individualizado',
+          label: 'Plano alimentar individualizado com substituições',
+        },
+        {
+          id: 'guia-organizacao',
+          label: 'Guia prático de compras e organização semanal',
+        },
+        {
+          id: 'material-digital',
+          label: 'Material digital de apoio após a consulta',
+        },
+        {
+          id: 'retorno-ajustes',
+          label: 'Consultas de retorno para revisão e ajustes',
+        },
+        {
+          id: 'canal-duvidas',
+          label: 'Canal de dúvidas entre consultas em dias úteis',
+        },
+        {
+          id: 'estrategia-treinos',
+          label: 'Estratégia nutricional periódica alinhada aos treinos',
+        },
+        {
+          id: 'readequacoes-ciclo',
+          label: 'Readequações contínuas ao longo de todo o ciclo',
+        },
+      ],
       items: [
         {
-          id: 'consulta-inicial',
-          name: 'Consulta inicial',
+          id: 'acompanhamento-inicial',
+          name: 'Acompanhamento Inicial',
           purpose: 'Ponto de partida',
+          price: 'R$ 290',
+          priceNote: 'Valor ilustrativo · consulta única',
           description:
-            'Indicada para quem deseja mapear a rotina atual, organizar as primeiras mudanças alimentares e sair com um planejamento estruturado e claro.',
-          ctaLabel: 'Conhecer esta modalidade',
+            'Indicado para mapear sua rotina atual, estruturar as primeiras escolhas e sair com um planejamento claro e aplicável.',
+          includedFeatureIds: [
+            'avaliacao-completa',
+            'plano-individualizado',
+            'guia-organizacao',
+            'material-digital',
+          ],
+          ctaLabel: 'Escolher plano Inicial',
         },
         {
-          id: 'acompanhamento',
-          name: 'Acompanhamento',
+          id: 'acompanhamento-intermediario',
+          name: 'Acompanhamento Intermediário',
           purpose: 'Consolidação prática',
+          price: 'R$ 690',
+          priceNote: 'Valor ilustrativo · ciclo bimestral',
           description:
-            'Pensado para acompanhar a adaptação ao planejamento inicial, observar respostas do cotidiano e ajustar estratégias conforme a evolução da rotina.',
-          ctaLabel: 'Conhecer esta modalidade',
+            'Pensado para acompanhar sua adaptação ao plano inicial, revisar dificuldades do cotidiano e calibrar estratégias.',
+          includedFeatureIds: [
+            'avaliacao-completa',
+            'plano-individualizado',
+            'guia-organizacao',
+            'material-digital',
+            'retorno-ajustes',
+            'canal-duvidas',
+          ],
+          ctaLabel: 'Escolher plano Intermediário',
         },
         {
-          id: 'acompanhamento-continuado',
-          name: 'Acompanhamento continuado',
-          purpose: 'Cuidado em ciclos',
+          id: 'acompanhamento-avancado',
+          name: 'Acompanhamento Avançado',
+          purpose: 'Suporte completo em ciclos',
+          price: 'R$ 1.190',
+          priceNote: 'Valor ilustrativo · ciclo trimestral',
           description:
-            'Voltado a quem atravessa diferentes fases de saúde, trabalho ou calendário esportivo e prefere revisões recorrentes para sustentar a constância.',
-          ctaLabel: 'Conhecer esta modalidade',
+            'Voltado a quem busca evolução contínua, ajustes recorrentes de rotina ou treinos e suporte próximo em todas as fases.',
+          highlight: true,
+          includedFeatureIds: [
+            'avaliacao-completa',
+            'plano-individualizado',
+            'guia-organizacao',
+            'material-digital',
+            'retorno-ajustes',
+            'canal-duvidas',
+            'estrategia-treinos',
+            'readequacoes-ciclo',
+          ],
+          ctaLabel: 'Escolher plano Avançado',
         },
       ],
     },
