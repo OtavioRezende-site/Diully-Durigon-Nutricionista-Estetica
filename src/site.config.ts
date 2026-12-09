@@ -317,7 +317,7 @@ export const siteConfig: SiteConfig = {
     name: 'Diully Durigon',
     shortName: 'Diully',
     title: 'Nutricionista Estética',
-    registration: '',
+    registration: 'CRN2 20524D',
     cityTag: '',
     bio: {
       eyebrow: 'Apresentação',
