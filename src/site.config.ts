@@ -324,8 +324,8 @@ export const siteConfig: SiteConfig = {
       heading: 'Conheça Diully Durigon',
       lead: 'Nutrição estética para conquistar o corpo que você quer, sem dieta que te faz sofrer.',
       paragraphs: [
-        'O trabalho de Diully Durigon parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
-        'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida — unindo atenção clínica às demandas práticas do dia a dia.',
+        'Diully Durigon é nutricionista estética e criadora do Método Essence, um acompanhamento pensado para mulheres que querem transformar o corpo sem viver de dieta restritiva e sem sofrer no processo.',
+        'Com mais de 200 mulheres transformadas, o método combina estratégia nutricional, rotina realista e acompanhamento próximo, para que o resultado apareça e se mantenha no dia a dia.',
       ],
       pillars: [
         {
@@ -371,7 +371,7 @@ export const siteConfig: SiteConfig = {
     identification: 'Diully Durigon • Nutricionista Estética',
     headline: 'O corpo que você quer, sem dieta que te faz sofrer.',
     subheadline:
-      'Acompanhamento nutricional personalizado para cuidar da sua saúde, respeitando sua rotina e seus objetivos.',
+      'Acompanhamento nutricional personalizado com o Método Essence, para cuidar da sua saúde e do seu corpo, respeitando a sua rotina e os seus objetivos.',
     primaryCta: {
       label: 'Agendar minha consulta',
       href: '#pre-contato',
@@ -383,7 +383,7 @@ export const siteConfig: SiteConfig = {
     videos: {
       enabled: true,
       concept:
-        'Vídeo realista de atendimento nutricional, escuta e planejamento alimentar em consultório.',
+        'Vídeo de cuidado estético e bem-estar corporal em ambiente de spa.',
       desktop: {
         mp4Url: 'https://www.pexels.com/download/video/6629664/',
         webmUrl: '',
@@ -398,10 +398,10 @@ export const siteConfig: SiteConfig = {
     covers: {
       desktopSrc: heroCoverDesktopImg,
       desktopAlt:
-        'Imagem ilustrativa de Diully Durigon em mesa de atendimento nutricional iluminada por luz natural.',
+        'Mesa de atendimento nutricional iluminada por luz natural.',
       mobileSrc: heroCoverMobileImg,
       mobileAlt:
-        'Retrato vertical ilustrativo de Diully Durigon em ambiente acolhedor de atendimento.',
+        'Ambiente acolhedor de atendimento nutricional.',
     },
     framing: {
       desktopObjectPosition: '50% 45%',
@@ -411,22 +411,22 @@ export const siteConfig: SiteConfig = {
   content: {
     areas: {
       eyebrow: 'Áreas de atuação',
-      title: 'Frentes de cuidado pensadas para diferentes momentos.',
+      title: 'Cuidado estético para o corpo que você quer.',
       subtitle:
-        'Selecione uma área para conhecer o foco das orientações e como o planejamento se adapta a cada demanda.',
+        'Conheça as frentes do acompanhamento e como o Método Essence se adapta a cada objetivo.',
       items: [
         {
-          id: 'nutricao-clinica',
+          id: 'nutricao-estetica',
           number: '01',
-          title: 'Nutrição clínica',
+          title: 'Nutrição estética',
           shortDescription:
-            'Cuidado alimentar direcionado ao equilíbrio do organismo, exames e saúde cotidiana.',
+            'Cuidado estético com foco em pele, corpo e composição corporal, com a saúde em primeiro lugar.',
           details:
-            'Avaliação cuidadosa de sintomas, histórico familiar, marcadores laboratoriais e hábitos diários para estruturar orientações alimentares compatíveis com a promoção da saúde e bem-estar geral.',
+            'Avaliação do seu momento atual, da sua rotina e dos seus objetivos estéticos para montar uma estratégia alimentar que valorize pele, corpo e bem-estar, sem dietas extremas.',
           focusPoints: [
-            'Leitura integrada do contexto clínico e alimentar',
-            'Ajustes graduais respeitando tolerâncias individuais',
-            'Atenção à qualidade nutricional das refeições',
+            'Estratégia estética alinhada à sua rotina e aos seus objetivos',
+            'Ajustes graduais, sem restrição extrema e sem culpa',
+            'Atenção à pele, ao corpo e à saúde como um todo',
           ],
           image: {
             src: areaClinicaImg,
@@ -435,17 +435,17 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
-          id: 'nutricao-esportiva',
+          id: 'transformacao-corporal',
           number: '02',
-          title: 'Nutrição esportiva',
+          title: 'Transformação corporal',
           shortDescription:
-            'Estratégia de energia, hidratação e recuperação alinhada à sua modalidade e rotina de treinos.',
+            'Um caminho prático para conquistar o corpo que você quer, com estratégia, rotina realista e acompanhamento.',
           details:
-            'Organização da alimentação antes, durante e após as sessões de exercício para apoiar disposição, constância e recuperação física de praticantes recreativos ou regulares.',
+            'Organização da alimentação e da rotina para apoiar a transformação do corpo com constância, respeitando o seu ritmo e a sua vida real.',
           focusPoints: [
-            'Distribuição energética de acordo com os horários de treino',
-            'Atenção à hidratação e recuperação entre sessões',
-            'Planejamento realista para dias de treino e descanso',
+            'Plano alimentar pensado para o seu objetivo corporal',
+            'Acompanhamento próximo durante todo o processo',
+            'Estratégias realistas para o dia a dia, sem dieta que faz sofrer',
           ],
           image: {
             src: areaEsportivaImg,
@@ -454,17 +454,17 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
-          id: 'organizacao-alimentar',
+          id: 'metodo-essence',
           number: '03',
-          title: 'Organização alimentar',
+          title: 'Método Essence',
           shortDescription:
-            'Estrutura prática para compras, cardápio da semana e refeições fora de casa sem rigidez.',
+            'O método da Diully para transformar o corpo com acompanhamento, estratégia e constância.',
           details:
-            'Construção de combinações simples, listas de equivalências e estratégias de preparo que tornam possível manter constância mesmo em semanas corridas ou viagens.',
+            'O Método Essence combina estratégia nutricional, organização da rotina e acompanhamento próximo, para que o resultado apareça e se mantenha no dia a dia.',
           focusPoints: [
-            'Listas de substituições claras para variar sem complicação',
-            'Roteiro prático para compras e pré-preparo semanal',
-            'Flexibilidade para compromissos sociais e trabalho',
+            'Estratégia nutricional personalizada para o seu objetivo',
+            'Organização da rotina para manter a constância',
+            'Acompanhamento próximo durante toda a evolução',
           ],
           image: {
             src: areaOrganizacaoImg,
@@ -508,9 +508,9 @@ export const siteConfig: SiteConfig = {
     },
     differentials: {
       eyebrow: 'Diferenciais',
-      title: 'Cuidado próximo, sem fórmulas prontas.',
+      title: 'Um método criado para a sua vida real.',
       subtitle:
-        'Cada decisão dentro da consulta prioriza viabilidade e respeito ao seu momento atual.',
+        'O Método Essence foi pensado para mulheres que querem resultado sem viver de dieta restritiva.',
       image: {
         src: diferenciaisImg,
         alt: 'Refeição natural colorida servida em prato de cerâmica sobre pedra clara sob luz suave.',
@@ -519,21 +519,21 @@ export const siteConfig: SiteConfig = {
       items: [
         {
           number: '01',
-          title: 'Planejamento que considera a rotina',
+          title: 'Sem dieta que faz sofrer',
           description:
-            'Horários de deslocamento, refeições em família, treinos e preferências reais guiam a estrutura do plano desde o primeiro rascunho.',
+            'Estratégias que respeitam a sua rotina, o seu paladar e a sua vida real, sem restrição extrema.',
         },
         {
           number: '02',
-          title: 'Orientações claras e aplicáveis',
+          title: 'Método Essence',
           description:
-            'Em vez de recomendações abstratas, você recebe exemplos concretos de combinações e trocas simples para o cotidiano.',
+            'Um acompanhamento estruturado, criado para transformar o corpo com constância e leveza.',
         },
         {
           number: '03',
-          title: 'Acompanhamento individualizado',
+          title: 'Mais de 200 mulheres transformadas',
           description:
-            'Os encontros observam como você se adapta às mudanças propostas, ajustando o caminho no ritmo possível para você.',
+            'Resultados reais de mulheres que passaram pelo método e mantiveram a evolução no dia a dia.',
         },
       ],
     },
@@ -690,9 +690,9 @@ export const siteConfig: SiteConfig = {
         'Qual é o melhor período para retorno?',
       ],
       objectives: [
-        'Nutrição clínica',
-        'Nutrição esportiva',
-        'Organização alimentar',
+        'Nutrição estética',
+        'Transformação corporal',
+        'Método Essence',
         'Outro objetivo',
       ],
       modalityOptions: [
@@ -748,30 +748,30 @@ export const siteConfig: SiteConfig = {
     },
     finalCta: {
       eyebrow: 'Próximo passo',
-      title: 'Quer conversar sobre o seu momento e conhecer o acompanhamento?',
+      title: 'Quer conhecer o Método Essence e começar a sua transformação?',
       subtitle:
-        'Organize seu contato inicial de forma simples para alinhar modalidade e disponibilidade de agenda.',
-      ctaLabel: 'Agendar minha consulta',
+        'Fale com a Diully no WhatsApp e dê o primeiro passo para o corpo que você quer, sem dieta que te faz sofrer.',
+      ctaLabel: 'Chamar no WhatsApp',
       href: '#pre-contato',
     },
   },
   contact: {
     whatsapp: {
-      number: '',
-      display: 'WhatsApp configurável para atendimento',
+      number: '5554999579382',
+      display: '+55 (54) 99957-9382',
       defaultMessage:
-        'Olá, gostaria de consultar informações sobre agendamento nutricional.',
-      baseUrl: '',
+        'Olá, Diully! Vim pelo seu site e quero saber mais sobre o Método Essence.',
+      baseUrl: 'https://wa.me/5554999579382?text=Ol%C3%A1%2C%20Diully!%20Vim%20pelo%20seu%20site%20e%20quero%20saber%20mais%20sobre%20o%20M%C3%A9todo%20Essence.',
     },
     instagram: {
-      handle: 'Perfil configurável no Instagram',
-      url: '',
+      handle: '@nutridiully',
+      url: 'https://www.instagram.com/nutridiully/',
     },
     email: {
-      address: 'contato@exemplo-demonstrativo.br',
-      mailto: 'mailto:contato@exemplo-demonstrativo.br',
+      address: '',
+      mailto: '',
     },
-    hours: 'Horários de atendimento configuráveis',
+    hours: 'Horários a combinar pelo WhatsApp',
   },
   location: {
     eyebrow: 'Localização',
@@ -818,8 +818,8 @@ export const siteConfig: SiteConfig = {
     ],
   },
   settings: {
-    demoMode: true,
-    demoNotice: 'Projeto demonstrativo. Profissional e conteúdo ilustrativos.',
+    demoMode: false,
+    demoNotice: '',
     demoActionNotices: {
       whatsapp:
         'Modo demonstrativo: nenhum número real foi vinculado. Quando configurado, este botão abrirá o WhatsApp com a mensagem contextual.',
@@ -828,7 +828,7 @@ export const siteConfig: SiteConfig = {
       maps:
         'Modo demonstrativo: nenhum endereço real foi configurado. Ao informar o endereço do consultório, Google Maps e Waze apontarão para a rota confirmada.',
     },
-    headerCtaLabel: 'Agendar consulta',
+    headerCtaLabel: 'Falar no WhatsApp',
     navigation: [
       { label: 'Sobre', href: '#apresentacao', sectionKey: 'presentation' },
       { label: 'Acompanhamento', href: '#etapas', sectionKey: 'steps' },
@@ -840,12 +840,12 @@ export const siteConfig: SiteConfig = {
       areas: true,
       steps: true,
       differentials: true,
-      modalities: true,
-      plans: true,
+      modalities: false,
+      plans: false,
       testimonials: false,
       preContact: true,
-      faq: true,
-      location: true,
+      faq: false,
+      location: false,
       finalCta: true,
     },
   },
