@@ -315,50 +315,50 @@ export function buildWhatsAppUrl(rawNumber: string, message?: string): string {
 export const siteConfig: SiteConfig = {
   professional: {
     name: 'Diully Durigon',
-    shortName: 'Diully Durigon',
+    shortName: 'Diully',
     title: 'Nutricionista Estética',
     registration: '',
-    cityTag: 'Atendimento Presencial e Online',
+    cityTag: '',
     bio: {
       eyebrow: 'Apresentação',
       heading: 'Conheça Diully Durigon',
-      lead: 'Um olhar técnico e acolhedor para que a alimentação dialogue com a sua vida real.',
+      lead: 'Nutrição estética para conquistar o corpo que você quer, sem dieta que te faz sofrer.',
       paragraphs: [
         'O trabalho de Diully Durigon parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
         'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida — unindo atenção clínica às demandas práticas do dia a dia.',
       ],
       pillars: [
         {
-          label: 'Escuta individualizada',
-          description: 'Atenção ao histórico alimentar, rotina de descanso, sinais do corpo e preferências.',
+          label: 'Método Essence',
+          description: 'Um acompanhamento estruturado para transformar o corpo sem dietas que fazem sofrer.',
         },
         {
-          label: 'Possibilidade prática',
-          description: 'Caminhos pensados para funcionar em casa, no trabalho e na prática esportiva.',
+          label: 'Rotina realista',
+          description: 'Estratégias que cabem na sua vida real, sem listas rígidas e sem culpa.',
         },
         {
-          label: 'Relação com a comida',
-          description: 'Orientação equilibrada, sem extremismos e com clareza para escolher com autonomia.',
+          label: 'Acompanhamento próximo',
+          description: 'Suporte contínuo ao longo do processo, com ajustes conforme a sua evolução.',
         },
       ],
     },
     portrait: {
       src: portraitDiullyImg,
-      alt: 'Retrato vertical ilustrativo da personagem demonstrativa Diully Durigon em ambiente claro de consultório.',
+      alt: 'Retrato de Diully Durigon, nutricionista estética.',
       objectPosition: '50% 18%',
-      caption: 'Imagem ilustrativa da personagem demonstrativa Diully Durigon.',
+      caption: 'Diully Durigon — Nutricionista Estética.',
     },
   },
   brand: {
     logo: {
       wordmark: 'Diully Durigon',
-      monogram: 'MD',
+      monogram: 'DD',
       descriptor: 'Nutricionista Estética',
     },
     colors: {
       warmWhite: '#F7F5EF',
       deepGreen: '#183D32',
-      supportSand: '#B6A58A',
+      supportSand: '#A9B85C',
       darkText: '#202A25',
       lightGreen: '#E6EDE6',
     },
@@ -369,7 +369,7 @@ export const siteConfig: SiteConfig = {
   },
   hero: {
     identification: 'Diully Durigon • Nutricionista Estética',
-    headline: 'Uma alimentação que faz sentido para a sua vida.',
+    headline: 'O corpo que você quer, sem dieta que te faz sofrer.',
     subheadline:
       'Acompanhamento nutricional personalizado para cuidar da sua saúde, respeitando sua rotina e seus objetivos.',
     primaryCta: {
@@ -385,12 +385,12 @@ export const siteConfig: SiteConfig = {
       concept:
         'Vídeo realista de atendimento nutricional, escuta e planejamento alimentar em consultório.',
       desktop: {
-        mp4Url: './assets/aistudio/V_deo_Tecnologia_Desktop_16_9_-_30s_5884b30e.mp4',
+        mp4Url: 'https://www.pexels.com/download/video/6629664/',
         webmUrl: '',
         aspectRatio: '16:9',
       },
       mobile: {
-        mp4Url: './assets/aistudio/V_deo_Tecnologia_Mobile_9_16_-_30s_be8c06fd.mp4',
+        mp4Url: 'https://www.pexels.com/download/video/30365359/',
         webmUrl: '',
         aspectRatio: '9:16',
       },
